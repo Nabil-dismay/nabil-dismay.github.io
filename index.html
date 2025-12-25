@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUIZ FOR BALLERS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- START SCREEN -->
+    <div class="screen active" id="screen-start">
+        <h1>Time for some brainfood!</h1>
+        <p>Test your trivia knowledge!</p>
+        <button id="start-btn">Let's fucking GO!</button>
+    </div>
+
+    <!-- QUIZ SCREEN -->
+    <div class="screen" id="trivia-board">
+        <div class="quiz-header">
+            <h2 id="question-text">Question shall be placed here!</h2>
+
+            <div class="quiz-info">
+                <p>Question <span id="current-question">1</span> of
+                    <span id="total-questions">5</span>
+                </p>
+                <p>Score: <span id="score">0</span></p>
+            </div>
+        </div>
+
+        <div id="answers-container" class="answer-container"></div>
+
+        <div class="progress-bar">
+            <div id="progress" class="progress"></div>
+        </div>
+    </div>
+
+    <!-- RESULT SCREEN -->
+    <div id="result-shows" class="screen">
+        <h1>Quiz Apotheosis</h1>
+
+        <div class="result-info">
+            <p>Your results <span id="final-score">0</span> out of
+                <span id="max-score">5</span>
+            </p>
+            <div id="result-message">Good Job!</div>
+        </div>
+
+        <button id="restart-btn">Take another Jab!</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
